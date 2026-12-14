@@ -45,7 +45,7 @@ nemesis/
 │   │       └── types.ts            # TypeScript interfaces matching Go models
 │   └── index.html
 ├── render.yaml                     # Render deployment blueprint
-└── CLAUDE.md                       # AI assistant context
+└── AGENTS.md                       # AI assistant context
 ```
 
 ## Getting Started
